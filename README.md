@@ -30,12 +30,11 @@ Random Forest Classifier.
 - requirements.txt – Required libraries
 
 ## Project Screenshots
+1. Application Home Page:
 <img width="940" height="872" alt="Screenshot 2026-12-18 232304" src="https://github.com/user-attachments/assets/1a42a6e7-a11c-4ac0-8d39-ffb5251831ef" />
 
+2. Crop Prediction Result:
 <img width="940" height="816" alt="Screenshot 2026-12-18 232852" src="https://github.com/user-attachments/assets/2accd8d5-cb0e-4044-aa5e-c203384576e3" />
-
-<img width="923" height="833" alt="Screenshot 2026-12-18 234200" src="https://github.com/user-attachments/assets/cd90848e-c27c-40fd-b167-e8d771e9ef37" />
-
 
 ## How to Run
 
