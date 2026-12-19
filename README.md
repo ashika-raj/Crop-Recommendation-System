@@ -29,6 +29,8 @@ Random Forest Classifier.
 - Crop_recommendation.csv – Dataset
 - requirements.txt – Required libraries
 
+## Project Screenshots
+
 ## How to Run
 
 1. Install the required libraries:
